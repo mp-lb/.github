@@ -38,6 +38,8 @@ Set up your computer from one file, and undo it.
 
 Private voice dictation for Linux: one shortcut, text on your clipboard.
 
+[https://github.com/mp-lb/simplvoice](https://github.com/mp-lb/simplvoice)
+
 ## mdkit
 
 A toolkit for building rich markdown editors.
