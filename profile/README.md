@@ -6,28 +6,40 @@
 
 ## 👾 simplkode
 A coding agent orchestrator with a square, no-nonsense interface.\
-[https://simplkode.com](https://simplkode.com)
+[mp-lb.dev/projects/simplkode](https://mp-lb.dev/projects/simplkode)
 
 ## 🏛️ Forum
 GitHub for markdown: a shared home for docs and agent skills.\
-[https://forumlabs.net](https://forumlabs.net)
+[mp-lb.dev/projects/forum](https://mp-lb.dev/projects/forum)
 
 ## 🍰 Cutaway
 A visual playground for seeing how full-stack apps work.\
-[https://cutaway.mp-lb.dev](https://cutaway.mp-lb.dev)
+[mp-lb.dev/projects/cutaway](https://mp-lb.dev/projects/cutaway)
 
 ## ⚡️ Zapper
 Run your projects without the need to think.\
-[https://zapper.mp-lb.dev](https://zapper.mp-lb.dev)
+[mp-lb.dev/projects/zapper](https://mp-lb.dev/projects/zapper)
 
 ## 🔧 Fitout
 Set up your computer from one file, and undo it.\
-[https://github.com/mp-lb/fitout](https://github.com/mp-lb/fitout)
+[mp-lb.dev/projects/fitout](https://mp-lb.dev/projects/fitout)
 
 ## 🎙️ simplvoice
 Private voice dictation for Linux: one shortcut, text on your clipboard.\
-[https://github.com/mp-lb/simplvoice](https://github.com/mp-lb/simplvoice)
+[mp-lb.dev/projects/simplvoice](https://mp-lb.dev/projects/simplvoice)
 
 ## 📝 mdkit
 A toolkit for building rich markdown editors.\
-[https://mdkit.mp-lb.dev](https://mdkit.mp-lb.dev)
+[mp-lb.dev/projects/mdkit](https://mp-lb.dev/projects/mdkit)
+
+## 👑 InProduct
+Put admin tools in your product.\
+[mp-lb.dev/projects/inproduct](https://mp-lb.dev/projects/inproduct)
+
+## 🐸 Zog
+Simple Zod-MongoDB integration.\
+[mp-lb.dev/projects/zog](https://mp-lb.dev/projects/zog)
+
+## 💌 Touchmark
+A workflow-focused software platform for managing conveyancing matters.\
+[mp-lb.dev/projects/touchmark](https://mp-lb.dev/projects/touchmark)
