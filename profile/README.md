@@ -35,11 +35,3 @@ A toolkit for building rich markdown editors.\
 ## 👑 InProduct
 Put admin tools in your product.\
 [mp-lb.dev/projects/inproduct](https://mp-lb.dev/projects/inproduct)
-
-## 🐸 Zog
-Simple Zod-MongoDB integration.\
-[mp-lb.dev/projects/zog](https://mp-lb.dev/projects/zog)
-
-## 💌 Touchmark
-A workflow-focused software platform for managing conveyancing matters.\
-[mp-lb.dev/projects/touchmark](https://mp-lb.dev/projects/touchmark)
