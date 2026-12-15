@@ -1,37 +1,37 @@
 # MAP Lab
 
-[mp-lb.dev](https://mp-lb.dev)
+[mplb.dev](https://mplb.dev)
 
 # Projects
 
 ## 👾 simplkode
 A coding agent orchestrator with a square, no-nonsense interface.\
-[mp-lb.dev/projects/simplkode](https://mp-lb.dev/projects/simplkode)
+[mplb.dev/projects/simplkode](https://mplb.dev/projects/simplkode)
 
 ## 🏛️ Forum
 GitHub for markdown: a shared home for docs and agent skills.\
-[mp-lb.dev/projects/forum](https://mp-lb.dev/projects/forum)
+[mplb.dev/projects/forum](https://mplb.dev/projects/forum)
 
 ## 🍰 Cutaway
 A visual playground for seeing how full-stack apps work.\
-[mp-lb.dev/projects/cutaway](https://mp-lb.dev/projects/cutaway)
+[mplb.dev/projects/cutaway](https://mplb.dev/projects/cutaway)
 
 ## ⚡️ Zapper
 Run your projects without the need to think.\
-[mp-lb.dev/projects/zapper](https://mp-lb.dev/projects/zapper)
+[mplb.dev/projects/zapper](https://mplb.dev/projects/zapper)
 
 ## 🔧 Fitout
 Set up your computer from one file, and undo it.\
-[mp-lb.dev/projects/fitout](https://mp-lb.dev/projects/fitout)
+[mplb.dev/projects/fitout](https://mplb.dev/projects/fitout)
 
 ## 🎙️ simplvoice
 Private voice dictation for Linux: one shortcut, text on your clipboard.\
-[mp-lb.dev/projects/simplvoice](https://mp-lb.dev/projects/simplvoice)
+[mplb.dev/projects/simplvoice](https://mplb.dev/projects/simplvoice)
 
 ## 📝 mdkit
 A toolkit for building rich markdown editors.\
-[mp-lb.dev/projects/mdkit](https://mp-lb.dev/projects/mdkit)
+[mplb.dev/projects/mdkit](https://mplb.dev/projects/mdkit)
 
 ## 👑 InProduct
 Put admin tools in your product.\
-[mp-lb.dev/projects/inproduct](https://mp-lb.dev/projects/inproduct)
+[mplb.dev/projects/inproduct](https://mplb.dev/projects/inproduct)
