@@ -28,9 +28,9 @@ Set up your computer from one file, and undo it.\
 Private voice dictation for Linux: one shortcut, text on your clipboard.\
 [mplb.dev/projects/simplvoice](https://mplb.dev/projects/simplvoice)
 
-## 📝 mdkit
-A toolkit for building rich markdown editors.\
-[mplb.dev/projects/mdkit](https://mplb.dev/projects/mdkit)
+## 🌐 Simplweb
+A local browser for AI agents that you can step into whenever needed.\
+[mplb.dev/projects/simplweb](https://mplb.dev/projects/simplweb)
 
 ## 👑 InProduct
 Put admin tools in your product.\
